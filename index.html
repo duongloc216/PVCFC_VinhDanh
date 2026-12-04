@@ -303,14 +303,14 @@ button:focus-visible{outline:2px solid white;outline-offset:4px}
 .opening .bigTitle,.opening .openingSub,.opening .heroTag{text-shadow:0 4px 30px rgba(0,20,35,.8)}
 @media(max-width:980px){.opening .openingCopy{max-width:none}}
 .wall{position:absolute;right:4vw;top:50%;transform:translateY(-50%);width:min(46vw,calc((100dvh - 190px)*8/7));display:grid;grid-template-columns:repeat(8,1fr);gap:.45vw;z-index:1;perspective:900px}
-.wt{aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative;opacity:0;transform:scale(.6) rotateY(40deg);filter:grayscale(1) brightness(.55);border:1px solid rgba(255,255,255,.16);background:linear-gradient(145deg,hsl(var(--h) 35% 38%),hsl(calc(var(--h) + 40) 30% 22%));transition:filter .6s,box-shadow .6s,border-color .6s,transform .6s}
+.wt{aspect-ratio:1;border-radius:50%;overflow:hidden;position:relative;opacity:0;transform:scale(.6) rotateY(40deg);filter:saturate(.55) brightness(.75);border:1px solid rgba(255,255,255,.16);background:linear-gradient(145deg,hsl(var(--h) 35% 38%),hsl(calc(var(--h) + 40) 30% 22%));transition:filter .6s,box-shadow .6s,border-color .6s,transform .6s}
 .wt img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
 .wt:after{content:attr(data-n);position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:clamp(10px,1.3vw,24px);color:rgba(255,255,255,.28)}
 .wt.has:after{display:none}
 .active .wt{animation:wtIn .7s cubic-bezier(.2,.9,.2,1) forwards;animation-delay:calc(.4s + var(--i)*.028s)}
 .opening.intro .wt{animation-delay:calc(var(--i) * 22ms + 6.6s)}
 @keyframes wtIn{to{opacity:.94;transform:none}}
-.opening:not(.intro) .wt.on{filter:none;transform:scale(1.12);opacity:1;z-index:3;border-color:rgba(104,215,204,.85);box-shadow:0 0 0 2px rgba(104,215,204,.25),0 0 28px rgba(104,215,204,.65)}
+.opening:not(.intro) .wt.on{filter:saturate(1.08) brightness(1.05);transform:scale(1.12);opacity:1;z-index:3;border-color:rgba(104,215,204,.85);box-shadow:0 0 0 2px rgba(104,215,204,.25),0 0 28px rgba(104,215,204,.65)}
 @media(max-width:980px){.wall{display:none}}
 
 .emblem{display:block;border-radius:50%;filter:drop-shadow(0 0 3px rgba(255,255,255,.9)) drop-shadow(0 0 14px rgba(160,210,255,.7)) drop-shadow(0 0 30px rgba(72,196,161,.45))}
